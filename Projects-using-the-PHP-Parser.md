@@ -1,0 +1,23 @@
+This is a list of projects using the PHP Parser. If you need more sample code than what the [documentation][doc] provides, this should be a good place to start.
+
+Feel free to add your own project to this list!
+
+### Static code analysis
+
+ * [scrutinizer/php-analyzer](https://github.com/scrutinizer-ci/php-analyzer) - Performs advanced static analysis on PHP code
+ * [QafooLabs/php-refactoring-browser](https://github.com/QafooLabs/php-refactoring-browser) - A command line refactoring tool for PHP
+ * [Trismegiste/Mondrian](https://github.com/Trismegiste/Mondrian) - A static php code analysis tool using the Graph Theory
+
+### Documentation Tools
+
+ * phpDocumentor2 via [phpDocumentor/Reflection](https://github.com/phpDocumentor/Reflection) - Reflection library to do Static Analysis for PHP Projects
+ * [fabpot/Sami](https://github.com/fabpot/Sami) - An API documentation generator
+ * [theseer/phpdox](https://github.com/theseer/phpdox) - Documentation generator for PHP Code using standard technology (SRC, DOCBLOCK, XML and XSLT)
+
+### Other
+
+ * [ircmaxell/PHPPHP](https://github.com/ircmaxell/PHPPHP) - A PHP VM implementation in PHP
+ * [schmittjoh/JMSTranslationBundle](https://github.com/schmittjoh/JMSTranslationBundle) - Puts the Symfony2 Translation Component on steroids
+
+  [doc]: https://github.com/nikic/PHP-Parser/tree/master/doc
+
