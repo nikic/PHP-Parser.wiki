@@ -14,6 +14,10 @@ Feel free to add your own project to this list!
  * [fabpot/Sami](https://github.com/fabpot/Sami) - An API documentation generator
  * [theseer/phpdox](https://github.com/theseer/phpdox) - Documentation generator for PHP Code using standard technology (SRC, DOCBLOCK, XML and XSLT)
 
+### Code Generation
+  * [webforge/webforge](https://github.com/pscheit/webforge) - A class reading and writing code generator as a fluent interface for the php parser
+  * [beberlei/DoctrineCodeGenerator](https://github.com/beberlei/DoctrineCodeGenerator) - A new replacement for code generation in doctrine
+
 ### Other
 
  * [ircmaxell/PHPPHP](https://github.com/ircmaxell/PHPPHP) - A PHP VM implementation in PHP
