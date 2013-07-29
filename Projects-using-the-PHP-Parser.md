@@ -22,6 +22,6 @@ Feel free to add your own project to this list!
 
  * [ircmaxell/PHPPHP](https://github.com/ircmaxell/PHPPHP) - A PHP VM implementation in PHP
  * [schmittjoh/JMSTranslationBundle](https://github.com/schmittjoh/JMSTranslationBundle) - Puts the Symfony2 Translation Component on steroids
+ * [igorw/galapagos](https://github.com/igorw/galapagos) - Backporting syntactic features of PHP
 
   [doc]: https://github.com/nikic/PHP-Parser/tree/master/doc
-
