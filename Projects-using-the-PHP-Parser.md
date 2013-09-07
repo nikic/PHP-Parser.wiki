@@ -24,5 +24,7 @@ Feel free to add your own project to this list!
  * [ircmaxell/PHPPHP](https://github.com/ircmaxell/PHPPHP) - A PHP VM implementation in PHP
  * [schmittjoh/JMSTranslationBundle](https://github.com/schmittjoh/JMSTranslationBundle) - Puts the Symfony2 Translation Component on steroids
  * [igorw/galapagos](https://github.com/igorw/galapagos) - Backporting syntactic features of PHP
+ * [jeremeamia/super_closure](https://github.com/jeremeamia/super_closure) - Wraps a PHP Closure to make it Serializable
+ * [deweller/PHPCodeIntel](https://github.com/deweller/PHPCodeIntel) - Intelligent code completion for PHP Projects in Sublime Text 2 and 3
 
   [doc]: https://github.com/nikic/PHP-Parser/tree/master/doc
