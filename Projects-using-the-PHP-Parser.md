@@ -18,6 +18,7 @@ Feel free to add your own project to this list!
   * [webforge/webforge](https://github.com/pscheit/webforge) - A class reading and writing code generator as a fluent interface for the php parser
   * [beberlei/DoctrineCodeGenerator](https://github.com/beberlei/DoctrineCodeGenerator) - A new replacement for code generation in doctrine
   * [Ocramius/CodeGenerationUtils](https://github.com/Ocramius/CodeGenerationUtils) - A set of code utilities to manipulate generated classes
+  * [daviddeutsch/php-rapidgen](https://github.com/daviddeutsch/php-rapidgen) - A fast PHP code generator from concise templates
 
 ### Other
 
