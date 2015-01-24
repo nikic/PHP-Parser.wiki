@@ -27,6 +27,7 @@ Feel free to add your own project to this list!
  * [igorw/galapagos](https://github.com/igorw/galapagos) - Backporting syntactic features of PHP
  * [jeremeamia/super_closure](https://github.com/jeremeamia/super_closure) - Wraps a PHP Closure to make it Serializable
  * [deweller/PHPCodeIntel](https://github.com/deweller/PHPCodeIntel) - Intelligent code completion for PHP Projects in Sublime Text 2 and 3
- * [tomzx/php-semver-checker](https://github.com/tomzx/php-semver-checker) - Determine semantic versioning based on two source tree.
+ * [tomzx/php-semver-checker](https://github.com/tomzx/php-semver-checker) - Determine semantic versioning based on two source tree
+ * [classpreloader/classpreloader](https://github.com/mtdowling/ClassPreloader) - Optimizes class loading performance by generating a single PHP file containing all of the autoloaded files
 
   [doc]: https://github.com/nikic/PHP-Parser/tree/master/doc
