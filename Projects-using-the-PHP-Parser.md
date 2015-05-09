@@ -28,7 +28,7 @@ Feel free to add your own project to this list!
  * [jeremeamia/super_closure](https://github.com/jeremeamia/super_closure) - Wraps a PHP Closure to make it Serializable
  * [deweller/PHPCodeIntel](https://github.com/deweller/PHPCodeIntel) - Intelligent code completion for PHP Projects in Sublime Text 2 and 3
  * [tomzx/php-semver-checker](https://github.com/tomzx/php-semver-checker) - Determine semantic versioning based on two source tree
- * [classpreloader/classpreloader](https://github.com/mtdowling/ClassPreloader) - Optimizes class loading performance by generating a single PHP file containing all of the autoloaded files
+ * [classpreloader/classpreloader](https://github.com/ClassPreloader/ClassPreloader) - Optimizes class loading performance by generating a single PHP file containing all of the autoloaded files
  * [cweagans/theforce](https://github.com/cweagans/theforce) - Intelligent code completion engine inspired by [Jedi](https://github.com/davidhalter/jedi)
  * [mkusher/padawan.php](https://github.com/mkusher/padawan.php) - Yet another intelligent code completion engine inspired by [Jedi](https://github.com/davidhalter/jedi)
 
