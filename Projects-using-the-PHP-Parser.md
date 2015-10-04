@@ -32,5 +32,6 @@ Feel free to add your own project to this list!
  * [cweagans/theforce](https://github.com/cweagans/theforce) - Intelligent code completion engine
  * [mkusher/padawan.php](https://github.com/mkusher/padawan.php) - Yet another intelligent code completion
  * [pk-fr/yakpro-po](https://github.com/pk-fr/yakpro-po) - YAK Pro - Php Obfuscator
+ * [pk-fr/yakpro-mtm](https://github.com/pk-fr/yakpro-mtm) - YAK Pro - mysql to mysqli converter
 
   [doc]: https://github.com/nikic/PHP-Parser/tree/master/doc
