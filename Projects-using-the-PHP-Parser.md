@@ -7,6 +7,7 @@ Feel free to add your own project to this list!
  * [scrutinizer/php-analyzer](https://github.com/scrutinizer-ci/php-analyzer) - Performs advanced static analysis on PHP code
  * [QafooLabs/php-refactoring-browser](https://github.com/QafooLabs/php-refactoring-browser) - A command line refactoring tool for PHP
  * [Trismegiste/Mondrian](https://github.com/Trismegiste/Mondrian) - A static php code analysis tool using the Graph Theory
+* [emanuil/php-reaper](https://github.com/emanuil/php-reaper) - A static php code analysis tool to discover SQL Injections in code that's using ADOdb
 
 ### Documentation Tools
 
