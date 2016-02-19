@@ -34,5 +34,6 @@ Feel free to add your own project to this list!
  * [mkusher/padawan.php](https://github.com/mkusher/padawan.php) - Yet another intelligent code completion
  * [pk-fr/yakpro-po](https://github.com/pk-fr/yakpro-po) - YAK Pro - Php Obfuscator
  * [pk-fr/yakpro-mtm](https://github.com/pk-fr/yakpro-mtm) - YAK Pro - mysql to mysqli converter
+ * [goaop/parser-reflection](https://github.com/goaop/parser-reflection) - Provides PHP native Reflection API by analyzing only Abstract Syntax Tree (AST) for the source files.
 
   [doc]: https://github.com/nikic/PHP-Parser/tree/master/doc
