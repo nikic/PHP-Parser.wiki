@@ -14,6 +14,7 @@ Feel free to add your own project to this list!
  * phpDocumentor2 via [phpDocumentor/Reflection](https://github.com/phpDocumentor/Reflection) - Reflection library to do Static Analysis for PHP Projects
  * [fabpot/Sami](https://github.com/fabpot/Sami) - An API documentation generator
  * [theseer/phpdox](https://github.com/theseer/phpdox) - Documentation generator for PHP Code using standard technology (SRC, DOCBLOCK, XML and XSLT)
+ * [ApiGen](https://github.com/apigen/apigen) - PHP 7.1 ready Smart and Simple Documentation for your PHP project
 
 ### Code Generation
   * [webforge/webforge](https://github.com/pscheit/webforge) - A class reading and writing code generator as a fluent interface for the php parser
