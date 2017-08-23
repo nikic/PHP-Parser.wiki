@@ -9,9 +9,13 @@ Feel free to add your own project to this list!
  * [Trismegiste/Mondrian](https://github.com/Trismegiste/Mondrian) - A static php code analysis tool using the Graph Theory
  * [emanuil/php-reaper](https://github.com/emanuil/php-reaper) - A static php code analysis tool to discover SQL Injections in code that's using ADOdb
 
-### Documentation Tools
+### Reflection
 
  * phpDocumentor2 via [phpDocumentor/Reflection](https://github.com/phpDocumentor/Reflection) - Reflection library to do Static Analysis for PHP Projects
+ * [Better Reflection](https://github.com/Roave/BetterReflection) - A Reflection API that aims to improve and provide more features than PHP's built-in reflection API
+
+### Documentation Tools
+
  * [fabpot/Sami](https://github.com/fabpot/Sami) - An API documentation generator
  * [theseer/phpdox](https://github.com/theseer/phpdox) - Documentation generator for PHP Code using standard technology (SRC, DOCBLOCK, XML and XSLT)
  * [ApiGen](https://github.com/apigen/apigen) - PHP 7.1 ready Smart and Simple Documentation for your PHP project
