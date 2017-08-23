@@ -11,8 +11,8 @@ Feel free to add your own project to this list!
 
 ### Reflection
 
- * phpDocumentor2 via [phpDocumentor/Reflection](https://github.com/phpDocumentor/Reflection) - Reflection library to do Static Analysis for PHP Projects
  * [Better Reflection](https://github.com/Roave/BetterReflection) - A Reflection API that aims to improve and provide more features than PHP's built-in reflection API
+ * phpDocumentor2 via [phpDocumentor/Reflection](https://github.com/phpDocumentor/Reflection) - Reflection library to do Static Analysis for PHP Projects
 
 ### Documentation Tools
 
