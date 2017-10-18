@@ -22,9 +22,9 @@ Feel free to add your own project to this list!
  * [fabpot/Sami](https://github.com/fabpot/Sami) - An API documentation generator
  * [theseer/phpdox](https://github.com/theseer/phpdox) - Documentation generator for PHP Code using standard technology (SRC, DOCBLOCK, XML and XSLT)
 
-### Code Refactoring
+### Automated Upgrading
 
-  * [TomasVotruba/Rector](https://github.com/TomasVotruba/Rector) - Refactors your code to newer version of Nette of Symfony framework.
+  * [RectorPHP/Rector](https://github.com/RectorPHP/Rector) - Refactors your code to newer version of Nette of Symfony framework.
 
 ### Code Generation
 
