@@ -24,7 +24,7 @@ Feel free to add your own project to this list!
 
 ### Automated Upgrading
 
-  * [RectorPHP/Rector](https://github.com/RectorPHP/Rector) - Refactors your code to newer version of Nette of Symfony framework.
+  * [rectorphp/rector](https://github.com/rectorphp/rector) - Instant refactoring and instant upgrades for PHP code, with Symfony, PHPUnit, CakePHP framework support out of the box
 
 ### Code Generation
 
