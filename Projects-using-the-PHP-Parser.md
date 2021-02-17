@@ -32,6 +32,7 @@ Feel free to add your own project to this list!
   * [beberlei/DoctrineCodeGenerator](https://github.com/beberlei/DoctrineCodeGenerator) - A new replacement for code generation in doctrine
   * [Ocramius/CodeGenerationUtils](https://github.com/Ocramius/CodeGenerationUtils) - A set of code utilities to manipulate generated classes
   * [daviddeutsch/php-rapidgen](https://github.com/daviddeutsch/php-rapidgen) - A fast PHP code generator from concise templates
+  * [open-code-modeling/php-code-ast](https://github.com/open-code-modeling/php-code-ast) - PHP code generator with an easy to use high level API and reverse engineering support
 
 ### Code Completion
 
